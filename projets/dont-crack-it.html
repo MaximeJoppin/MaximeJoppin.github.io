@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Don’t Crack It! – Maxime Joppin</title>
+  <meta name="description" content="Mon deuxième jeu Roblox : voler un œuf en voiture et le ramener sans le casser, avec 109 créatures et 20 zones.">
+  <meta name="theme-color" content="#0a0a09">
+  <meta property="og:title" content="Don’t Crack It! – Maxime Joppin">
+  <meta property="og:description" content="Mon deuxième jeu Roblox : voler un œuf en voiture et le ramener sans le casser, avec 109 créatures et 20 zones.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="../assets/img/mm/hero.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0a09'/%3E%3Crect x='8' y='8' width='16' height='16' rx='3' fill='%23d1a00b'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/base16/tomorrow-night.min.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div class="bg" aria-hidden="true"><div class="grid"></div><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><i class="spot"></i></div>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="../index.html#top">Maxime Joppin</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="../index.html#projets">Projets</a></li>
+          <li><a href="../index.html#competences">Compétences</a></li>
+          <li><a href="../index.html#parcours">Parcours</a></li>
+          <li><a href="../assets/CV_Maxime_Joppin.pdf" target="_blank" rel="noopener">CV</a></li>
+          <li><a class="cta" href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" class="case">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Fil d’Ariane"><a href="../index.html#projets">← Tous les projets</a></nav>
+      <header class="cs-head" id="top">
+        <p class="kicker">Jeu vidéo · Projet personnel</p>
+        <h1>Don’t Crack It!</h1>
+        <p class="cs-tagline">Mon deuxième jeu Roblox : voler un œuf en voiture et le ramener sans le casser, avec 109 créatures et 20 zones.</p>
+        
+      </header>
+      <figure class="cs-cover"><img src="../assets/img/dci/cover.jpg" alt="Don’t Crack It!"></figure>
+      <div class="cs-grid">
+        <aside class="cs-side">
+          <dl class="meta"><div><dt>Rôle</dt><dd>Seul développeur (code, game design, 3D)</dd></div><div><dt>Durée</dt><dd>Depuis décembre 2026</dd></div><div><dt>Équipe</dt><dd>Solo</dd></div><div><dt>Statut</dt><dd>En développement, pas encore publié</dd></div></dl>
+          <h3>Technologies</h3>
+          <ul class="stack"><li>Luau (strict)</li><li>Roblox Studio</li><li>Rojo</li><li>Lune (tests)</li><li>Blender + Python</li><li>Claude Code</li></ul>
+          <h3>Compétences BUT</h3>
+          <ul class="but"><li><b>C1</b> Réaliser un développement d’application</li><li><b>C2</b> Optimiser des applications</li><li><b>C5</b> Conduire un projet</li></ul>
+        </aside>
+        <div class="cs-main">
+          <section class="cs-block lead"><h2>En bref</h2><p>Le joueur lance sa voiture en drift, vole un œuf dans le nid d’une maman géante, puis fonce vers sa base en évitant les obstacles. Plus l’œuf arrive intact, plus la créature qui en sort peut être rare.</p><dl class="stats big"><div><dt>109</dt><dd>créatures animées</dd></div><div><dt>20</dt><dd>zones et voitures</dd></div><div><dt>82</dt><dd>tests automatisés</dd></div><div><dt>108</dt><dd>commits</dd></div></dl></section>
+        <section class="cs-block"><h2>Ce que j’ai construit</h2><ul>
+        <li><strong>Serveur autoritaire</strong> : zone atteinte, chocs, tirages, argent et sauvegarde sont décidés par le serveur. Le client conduit la voiture et affiche les obstacles.</li>
+        <li><strong>Équilibrage par simulation</strong> : un script joue des parties complètes et mesure le temps nécessaire pour atteindre chaque zone, avant tout essai en jeu.</li>
+        <li><strong>Chaîne de production 3D</strong> : planche et première forme générées par IA, puis nettoyage, symétrie, peinture, squelette et animations par scripts Python dans Blender.</li>
+        <li><strong>Tutoriel et progression</strong> : une consigne à la fois, 16 pots d’échappement, renaissances, quêtes et index des espèces.</li>
+      </ul></section>
+        <section class="cs-block"><h2>Réutiliser sans repartir de zéro</h2><p>Le projet est extrait de <a href="monster-museum.html">Monster Museum</a> : j’ai repris l’architecture, les outils et les règles de qualité, et un test vérifie que le code ne dépend plus d’aucun module de l’ancien jeu. Le développement est assisté par Claude Code. J’essaie moi-même chaque passe en jeu et mes retours fixent la suivante.</p></section>
+        <section class="cs-block"><h2>Captures et documents</h2>
+          <div class="gallery">
+            <figure><button type="button" class="zoom" data-src="../assets/img/dci/monstres.jpg" data-caption="Vingt des 109 créatures du jeu"><img src="../assets/img/dci/monstres.jpg" alt="Vingt des 109 créatures du jeu" loading="lazy"></button><figcaption>Vingt des 109 créatures du jeu</figcaption></figure>
+            <figure><button type="button" class="zoom contain" data-src="../assets/img/dci/voitures.jpg" data-caption="Cinq des 20 voitures, sous plusieurs angles"><img src="../assets/img/dci/voitures.jpg" alt="Cinq des 20 voitures, sous plusieurs angles" loading="lazy"></button><figcaption>Cinq des 20 voitures, sous plusieurs angles</figcaption></figure>
+            <figure><button type="button" class="zoom" data-src="../assets/img/dci/animaux-studio.jpg" data-caption="Les premières créatures posées dans Roblox Studio"><img src="../assets/img/dci/animaux-studio.jpg" alt="Les premières créatures posées dans Roblox Studio" loading="lazy"></button><figcaption>Les premières créatures posées dans Roblox Studio</figcaption></figure>
+          </div>
+        </section>
+        <section class="cs-block"><h2>Extraits de code</h2>
+          <figure class="code">
+            <figcaption><span class="path">src/shared/Domain/DciFortune.luau</span><span class="note">Les coups de pouce de la chance sont un calcul pur : ils se testent et se simulent sans lancer le jeu.</span></figcaption>
+            <pre><code class="language-lua">-- Coup de pouce dû à cette éclosion, ou nil. `top` : meilleure zone du joueur. L'excellent tirage attend qu'il y soit, et
+-- que l'enclos `pen` soit à la mesure de cette zone (ni presque vide, ni déjà bien au-delà).
+function DciFortune.due(zones: any, eco: any, s: State, zone: number, top: number, pen: number): string?
+	local f = eco.fortune
+	local unit, most = common(zones, zone), pen * f.big.pen[2]
+	local fits = most &gt; unit * f.big.ratio[1] and most &lt;= unit * f.big.ratio[2]
+	if s.owed or s.hatches + 1 == f.starter.hatch then
+		return "Starter"
+	elseif s.wait &gt;= f.big.after and zone &gt;= top and fits then
+		return "Big"
+	elseif s.dry &gt;= f.good.after then
+		return "Good"
+	end
+	return nil
+end</code></pre>
+          </figure>
+        </section>
+        </div>
+      </div>
+      <nav class="cs-nav" aria-label="Autres projets">
+        <a href="monster-museum.html"><small>← Projet précédent</small>Monster Museum</a>
+        <a href="prospection-n8n.html"><small>Projet suivant →</small>Prospection B2B avec n8n</a>
+      </nav>
+    </div>
+  </main>
+  <div class="lightbox" hidden><button type="button" class="lb-close" aria-label="Fermer">×</button><img alt=""><p></p></div>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Maxime Joppin · Site statique fait main, hébergé sur GitHub Pages</span>
+      <span><a href="https://www.linkedin.com/in/maxime-joppin" target="_blank" rel="noopener">LinkedIn</a> &nbsp;|&nbsp; <a href="https://github.com/MaximeJoppin" target="_blank" rel="noopener">GitHub</a> &nbsp;|&nbsp; <a href="#top">Retour en haut</a></span>
+    </div>
+  </footer>
+  <script src="../assets/main.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script>window.hljs && hljs.highlightAll();</script>
+</body>
+</html>

@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Monster Museum – Maxime Joppin</title>
-  <meta name="description" content="Jeu multijoueur Roblox : 55 000 lignes de Luau typé, architecture serveur autoritaire et tests automatisés.">
+  <meta name="description" content="Jeu multijoueur en ligne sur Roblox : plus de 110 000 lignes de Luau typé, serveur autoritaire et 499 tests automatisés.">
   <meta name="theme-color" content="#0a0a09">
   <meta property="og:title" content="Monster Museum – Maxime Joppin">
-  <meta property="og:description" content="Jeu multijoueur Roblox : 55 000 lignes de Luau typé, architecture serveur autoritaire et tests automatisés.">
+  <meta property="og:description" content="Jeu multijoueur en ligne sur Roblox : plus de 110 000 lignes de Luau typé, serveur autoritaire et 499 tests automatisés.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="../assets/img/mm/hero.jpg">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0a09'/%3E%3Crect x='8' y='8' width='16' height='16' rx='3' fill='%23d1a00b'/%3E%3C/svg%3E">
@@ -42,27 +42,33 @@
       <header class="cs-head" id="top">
         <p class="kicker">Jeu vidéo · Projet personnel</p>
         <h1>Monster Museum</h1>
-        <p class="cs-tagline">Jeu multijoueur Roblox : 55 000 lignes de Luau typé, architecture serveur autoritaire et tests automatisés.</p>
-        
+        <p class="cs-tagline">Jeu multijoueur en ligne sur Roblox : plus de 110 000 lignes de Luau typé, serveur autoritaire et 499 tests automatisés.</p>
+        <div class="cs-links"><a class="btn" href="https://www.roblox.com/games/94517605287818/Build-a-Monster-Museum" target="_blank" rel="noopener">Voir le jeu sur Roblox</a></div>
       </header>
       <figure class="cs-cover"><img src="../assets/img/mm/hero.jpg" alt="Monster Museum"></figure>
       <div class="cs-grid">
         <aside class="cs-side">
-          <dl class="meta"><div><dt>Rôle</dt><dd>Seul développeur (code, game design, 3D, audio)</dd></div><div><dt>Durée</dt><dd>Depuis novembre 2026</dd></div><div><dt>Équipe</dt><dd>Solo</dd></div><div><dt>Statut</dt><dd>En développement, publié en privé sur Roblox</dd></div></dl>
+          <dl class="meta"><div><dt>Rôle</dt><dd>Seul développeur (code, game design, 3D, audio)</dd></div><div><dt>Durée</dt><dd>Depuis novembre 2026</dd></div><div><dt>Équipe</dt><dd>Solo</dd></div><div><dt>Statut</dt><dd>En ligne sur Roblox, mis à jour régulièrement</dd></div></dl>
           <h3>Technologies</h3>
           <ul class="stack"><li>Luau (strict)</li><li>Roblox Studio</li><li>Rojo</li><li>Lune (tests)</li><li>Blender + Python</li><li>Git</li><li>Claude Code</li></ul>
           <h3>Compétences BUT</h3>
           <ul class="but"><li><b>C1</b> Réaliser un développement d’application</li><li><b>C2</b> Optimiser des applications</li><li><b>C4</b> Gérer des données</li><li><b>C5</b> Conduire un projet</li></ul>
         </aside>
         <div class="cs-main">
-          <section class="cs-block lead"><h2>En bref</h2><p>Un jeu Roblox multijoueur où l’on explore des zones, met des monstres KO, les ramène dans son musée et les expose pour gagner de l’argent. Les autres joueurs peuvent voler un monstre pendant son transport : c’est le cœur de l’interaction.</p><dl class="stats big"><div><dt>216</dt><dd>fichiers Luau</dd></div><div><dt>55 k</dt><dd>lignes de code</dd></div><div><dt>95</dt><dd>commits</dd></div><div><dt>34</dt><dd>services serveur</dd></div></dl></section>
+          <section class="cs-block lead"><h2>En bref</h2><p>Un jeu Roblox multijoueur où l’on explore des zones, met des monstres KO, les ramène dans son musée et les expose pour gagner de l’argent. Les autres joueurs peuvent voler un monstre pendant son transport : c’est le cœur de l’interaction. Le jeu est public : 7 zones, 58 monstres, 5 langues.</p><dl class="stats big"><div><dt>118 k</dt><dd>lignes de code</dd></div><div><dt>499</dt><dd>tests automatisés</dd></div><div><dt>523</dt><dd>commits</dd></div><div><dt>60</dt><dd>services serveur</dd></div></dl></section>
         <section class="cs-block"><h2>Le défi</h2><p>Un jeu multijoueur se fait tricher dès que le client décide de quelque chose. Il fallait aussi que les règles du jeu (combat, économie, progression) puissent être testées et équilibrées <em>sans</em> lancer Roblox Studio à chaque fois.</p></section>
         <section class="cs-block"><h2>Ce que j’ai construit</h2><ul>
         <li><strong>Serveur autoritaire</strong> : génération, captures, transport, vol, revenus et sauvegarde sont décidés par le serveur. Chaque RemoteEvent est validé et limité par un seau à jetons par joueur.</li>
-        <li><strong>Domaine pur testable</strong> : 22 modules de règles sans API Roblox (machine à états des monstres, économie, musée…), testés hors Studio avec Lune.</li>
+        <li><strong>Domaine pur testable</strong> : 53 modules de règles sans API Roblox (machine à états des monstres, économie, construction du musée…), testés hors Studio avec Lune.</li>
         <li><strong>Simulations d’équilibrage</strong> : scripts qui jouent des carrières complètes, des combats et des vols par agents pour calibrer les valeurs de <code>Config/</code>.</li>
-        <li><strong>Pipeline de contenu</strong> : modèles low poly générés en Python dans Blender puis importés par des outils d’édition ; 11 espèces modélisées et animées, 5 zones.</li>
+        <li><strong>Pipeline de contenu</strong> : modèles low poly générés en Python dans Blender puis importés par des outils d’édition ; 58 monstres et 7 zones.</li>
         <li><strong>Qualité</strong> : typage strict, vérification de types en CI locale, linter (selene), formatage (stylua), localisation complète (aucun texte en dur).</li>
+      </ul></section>
+        <section class="cs-block"><h2>Depuis la mise en ligne</h2><ul>
+        <li><strong>Musée à construire</strong> : le joueur part d’un terrain vide et bâtit son musée pièce par pièce. Cinq grands chantiers avancent en temps réel, même hors ligne.</li>
+        <li><strong>Nouveaux systèmes</strong> : compagnons de combat, œufs et fusion, quêtes, chasseur itinérant, classements et boss final, Omnithor.</li>
+        <li><strong>Décisions guidées par les mesures</strong> : un entonnoir suit chaque étape du tutoriel. Les pertes de joueurs qu’il a montrées m’ont conduit à refaire tout le début de partie.</li>
+        <li><strong>Exploitation</strong> : migrations de sauvegarde versionnées (profil v22), achats confirmés seulement après écriture de la sauvegarde, page du jeu et campagnes publicitaires.</li>
       </ul></section>
         <section class="cs-block"><h2>Méthode</h2><p>Documentation de conception versionnée (règles ✅ validées / 🟡 proposées / ❓ ouvertes), audits réguliers, et un flux de travail assisté par IA avec Claude Code : skills et serveurs MCP sur mesure (Roblox Studio, Blender), toujours relu et vérifié par les tests.</p></section>
         <section class="cs-block"><h2>En vidéo</h2>
@@ -70,6 +76,10 @@
         </section>
         <section class="cs-block"><h2>Captures et documents</h2>
           <div class="gallery">
+            <figure><button type="button" class="zoom" data-src="../assets/img/mm/musee-tycoon.jpg" data-caption="Le nouveau musée, entièrement construit, dans Roblox Studio"><img src="../assets/img/mm/musee-tycoon.jpg" alt="Le nouveau musée, entièrement construit, dans Roblox Studio" loading="lazy"></button><figcaption>Le nouveau musée, entièrement construit, dans Roblox Studio</figcaption></figure>
+            <figure><button type="button" class="zoom contain" data-src="../assets/img/mm/musee-etapes.jpg" data-caption="Les étapes de construction, du terrain vide au musée complet (Blender)"><img src="../assets/img/mm/musee-etapes.jpg" alt="Les étapes de construction, du terrain vide au musée complet (Blender)" loading="lazy"></button><figcaption>Les étapes de construction, du terrain vide au musée complet (Blender)</figcaption></figure>
+            <figure><button type="button" class="zoom" data-src="../assets/img/mm/musee-hall.jpg" data-caption="Le hall du musée"><img src="../assets/img/mm/musee-hall.jpg" alt="Le hall du musée" loading="lazy"></button><figcaption>Le hall du musée</figcaption></figure>
+            <figure><button type="button" class="zoom" data-src="../assets/img/mm/omnithor.jpg" data-caption="Omnithor, le boss final (rendu Blender)"><img src="../assets/img/mm/omnithor.jpg" alt="Omnithor, le boss final (rendu Blender)" loading="lazy"></button><figcaption>Omnithor, le boss final (rendu Blender)</figcaption></figure>
             <figure><button type="button" class="zoom" data-src="../assets/img/mm/lobby.jpg" data-caption="Le lobby : zone sécurisée circulaire autour des six musées"><img src="../assets/img/mm/lobby.jpg" alt="Le lobby : zone sécurisée circulaire autour des six musées" loading="lazy"></button><figcaption>Le lobby : zone sécurisée circulaire autour des six musées</figcaption></figure>
             <figure><button type="button" class="zoom" data-src="../assets/img/mm/jungle.jpg" data-caption="Zone 3, la jungle : décor low poly généré dans Blender"><img src="../assets/img/mm/jungle.jpg" alt="Zone 3, la jungle : décor low poly généré dans Blender" loading="lazy"></button><figcaption>Zone 3, la jungle : décor low poly généré dans Blender</figcaption></figure>
             <figure><button type="button" class="zoom" data-src="../assets/img/mm/thornfang.jpg" data-caption="Thornfang, une des espèces de la zone 1"><img src="../assets/img/mm/thornfang.jpg" alt="Thornfang, une des espèces de la zone 1" loading="lazy"></button><figcaption>Thornfang, une des espèces de la zone 1</figcaption></figure>
@@ -135,7 +145,7 @@ end</code></pre>
       </div>
       <nav class="cs-nav" aria-label="Autres projets">
         <a href="chatbot-wordpress.html"><small>← Projet précédent</small>Chatbot IA WordPress</a>
-        <a href="maxtcg.html"><small>Projet suivant →</small>MaxTCG</a>
+        <a href="dont-crack-it.html"><small>Projet suivant →</small>Don’t Crack It!</a>
       </nav>
     </div>
   </main>

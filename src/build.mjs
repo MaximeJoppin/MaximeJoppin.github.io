@@ -114,18 +114,18 @@ function renderIndex() {
   // Compétences : chaque compétence renvoie aux projets qui la prouvent
   const proof = (slugs) => slugs.map((s) => `<a href="projets/${s}.html">${esc(projects.find((x) => x.slug === s).title)}</a>`).join(', ');
   const skills = [
-    ['Développement web', [['PHP', ['hookbuilder', 'custom-css-js', 'chatbot-wordpress']], ['JavaScript ES6, POO', ['destiny-codex', 'chatbot-wordpress']], ['HTML / CSS', ['maxtcg', 'custom-css-js']], ['SQL, PostgreSQL', ['maxtcg', 'hookbuilder']], ['Webpack, API REST', ['destiny-codex']]]],
+    ['Développement web', [['PHP', ['hookbuilder', 'custom-css-js', 'chatbot-wordpress']], ['JavaScript ES6, POO', ['destiny-codex', 'chatbot-wordpress']], ['HTML / CSS', ['maxtcg', 'custom-css-js']], ['SQL, PostgreSQL', ['maxtcg', 'hookbuilder']], ['Webpack', ['destiny-codex']], ['API REST', ['destiny-codex', 'prospection-n8n']]]],
     ['CMS & e-commerce', [['PrestaShop : modules, hooks, ORM', ['maxtcg', 'hookbuilder', 'custom-css-js']], ['WordPress : plugins', ['chatbot-wordpress']], ['Twig, Smarty', ['hookbuilder', 'custom-css-js']]]],
-    ['Logiciel & jeu', [['Luau typé, client / serveur', ['monster-museum']], ['C++17, Make, tests unitaires', ['cgshop']], ['Python (Blender, scripts)', ['monster-museum']], ['C, Arduino', []]]],
-    ['IA & automatisation', [['API OpenAI, prompt système', ['chatbot-wordpress']], ['Claude Code, skills, MCP', ['monster-museum']], ['n8n', []], ['Évaluation de LLM (AI Trainer)', []]]],
-    ['Méthodes & outils', [['Git, GitLab, merge requests', ['cgshop', 'monster-museum']], ['Scrum, RACI, risques', ['cgshop']], ['Tests et simulations', ['monster-museum', 'cgshop']], ['VS Code, Rojo, Blender', ['monster-museum']]]],
+    ['Logiciel & jeu', [['Luau typé, client / serveur', ['monster-museum', 'dont-crack-it']], ['Java, JavaFX, Maven', ['coffre-mots-de-passe']], ['C++17, Make, tests unitaires', ['cgshop']], ['Python (Blender, scripts)', ['monster-museum', 'dont-crack-it']], ['C, Arduino', []]]],
+    ['IA & automatisation', [['API OpenAI, prompt système', ['chatbot-wordpress']], ['Claude Code, skills, MCP', ['monster-museum', 'dont-crack-it']], ['n8n, LLM à sortie structurée', ['prospection-n8n']], ['Évaluation de LLM (AI Trainer)', []]]],
+    ['Méthodes & outils', [['Git, GitLab, merge requests', ['cgshop', 'monster-museum']], ['Scrum, RACI, risques', ['cgshop']], ['Tests et simulations', ['monster-museum', 'dont-crack-it', 'cgshop', 'coffre-mots-de-passe']], ['VS Code, Rojo, Blender', ['monster-museum']]]],
   ].map(([cat, items]) => `
           <div>
             <h3>${esc(cat)}</h3>
             <ul>${items.map(([s, sl]) => `<li><span>${esc(s)}</span>${sl.length ? `<small>${proof(sl)}</small>` : ''}</li>`).join('')}</ul>
           </div>`).join('');
 
-  const html = head('Maxime Joppin – Développeur web & applications', 'Portfolio de Maxime Joppin, étudiant en BUT Informatique : jeu multijoueur Roblox, boutique et modules PrestaShop, outils C++, applications JavaScript. Recherche un stage d’avril à juin 2027.', '') + header('') + `
+  const html = head('Maxime Joppin – Développeur web & applications', 'Portfolio de Maxime Joppin, étudiant en BUT Informatique : jeux multijoueurs Roblox, boutique et modules PrestaShop, outils C++, applications Java et JavaScript, automatisations n8n. Recherche un stage d’avril à juin 2027.', '') + header('') + `
   <main id="contenu">
     <section class="hero" id="top">
       <div class="shapes" aria-hidden="true"><i class="ring"></i><i class="sq"></i><i class="dots"></i></div>
@@ -134,7 +134,7 @@ function renderIndex() {
           <p class="eyebrow">Étudiant en BUT Informatique · Arles</p>
           <h1><span>Maxime</span><span>Joppin</span></h1>
           <p class="role">Développeur web &amp; applications</p>
-          <p class="hero-lede">De la boutique PrestaShop au jeu multijoueur de 55 000 lignes, je conçois, je code et je mets en ligne, en autonomie comme en équipe.</p>
+          <p class="hero-lede">De la boutique PrestaShop au jeu multijoueur de plus de 110 000 lignes, je conçois, je code et je mets en ligne, en autonomie comme en équipe.</p>
           <p class="status">Je cherche un stage de 12 semaines, d’avril à juin 2027</p>
           <div class="actions">
             <a class="btn" href="#projets">Voir mes projets</a>
@@ -153,8 +153,8 @@ function renderIndex() {
       </div>
       <div class="wrap">
         <dl class="numbers">
-          <div><dt>7</dt><dd>projets détaillés, avec code et captures</dd></div>
-          <div><dt>6</dt><dd>langages en projet : PHP, JS, Luau, C++, Python, SQL</dd></div>
+          <div><dt>${projects.length}</dt><dd>projets détaillés, avec code et captures</dd></div>
+          <div><dt>7</dt><dd>langages en projet : PHP, JS, Luau, C++, Java, Python, SQL</dd></div>
           <div><dt>3</dt><dd>modules et plugins écrits sur mesure</dd></div>
           <div><dt>C1</dt><dd>en anglais, espagnol et italien lus et écrits</dd></div>
         </dl>
@@ -194,7 +194,7 @@ ${featuredHtml}
           <div class="section-head"><h2>Parcours</h2></div>
           <ol class="timeline">
             <li class="next"><time>Avril – juin 2027</time><h3>Stage de 12 semaines</h3><p>Je cherche une équipe de développement où contribuer à de vrais projets, web ou applicatifs.</p></li>
-            <li><time>En cours</time><h3>BUT Informatique, parcours Réalisation d’applications</h3><p>IUT d’Arles, Aix-Marseille Université. Projets en C++, JavaScript, bases de données et gestion de projet.</p></li>
+            <li><time>En cours</time><h3>BUT Informatique, parcours Réalisation d’applications</h3><p>IUT d’Arles, Aix-Marseille Université. Projets en C++, Java, JavaScript, bases de données et gestion de projet.</p></li>
             <li><time>Depuis 2023</time><h3>AI Trainer, DataAnnotation (freelance)</h3><p>Détection d’hallucinations et d’erreurs logiques dans des réponses de modèles d’IA, vérification factuelle, rédaction de prompts complexes en français.</p></li>
             <li><time>2025</time><h3>Stage chez mid-digital</h3><p>Découverte de PrestaShop et de WordPress en agence, premières automatisations avec n8n.</p></li>
             <li><time>Job étudiant</time><h3>Employé rayon fruits &amp; légumes, Leclerc</h3><p>Relation client, organisation du rayon, travail en équipe.</p></li>
